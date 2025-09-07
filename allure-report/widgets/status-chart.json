@@ -1,0 +1,1 @@
+[{"uid":"3192146cf1f7c4f3","name":"GET /users should return list of users","time":{"start":1757256665763,"stop":1757256666107,"duration":344},"status":"passed","severity":"normal"},{"uid":"d495f7d3b384fbf2","name":"Summary","time":{"start":1757244799669,"stop":1757244799675,"duration":6},"status":"passed","severity":"normal"}]
